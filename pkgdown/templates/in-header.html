@@ -35,13 +35,33 @@
   "publisher": {
     "@type": "Organization",
     "name": "openwashdata",
-    "url": "https://openwashdata.org"
+    "url": "https://openwashdata.org",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Global Health Engineering",
+      "url": "https://ghe.ethz.ch/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://ror.org/03zqk4w67",
+        "name": "Institute of Design, Materials and Fabrication",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://ror.org/05a28rw58",
+          "name": "ETH Zurich"
+        }
+      }
+    }
   },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
     "name": "openwashdata",
     "url": "https://openwashdata.org/pages/gallery/data/"
   },
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Dowa and Ntchisi Districts, Malawi"
+  },
+  "temporalCoverage": "2019-07-01",
   "variableMeasured": [
     {
       "@type": "PropertyValue",
@@ -219,13 +239,13 @@
       "@type": "DataDownload",
       "name": "dowaodf.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/dowaodfsurvey/main/inst/extdata/dowaodf.csv"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/dowaodfsurvey/v1.0.1/inst/extdata/dowaodf.csv"
     },
     {
       "@type": "DataDownload",
       "name": "dowaodf.xlsx",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/dowaodfsurvey/main/inst/extdata/dowaodf.xlsx"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/dowaodfsurvey/v1.0.1/inst/extdata/dowaodf.xlsx"
     }
   ]
 }

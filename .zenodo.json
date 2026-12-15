@@ -1,0 +1,30 @@
+{
+  "title": "ODF Household Survey, Ntchisi and Dowa Districts, Malawi 2019",
+  "description": "<p>This dataset contains results from a household-level WASH (Water, Sanitation, and Hygiene) survey conducted on July 1st, 2019 in Mduku GVH, Dowa District, within the catchment area of Mbingwa Health Centre, Malawi. The purpose of the survey was to assess sanitation infrastructure, hygiene practices, and menstrual hygiene management (MHM) as part of an Open Defecation Free (ODF) verification exercise.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/dowaodfsurvey/\">https://openwashdata.github.io/dowaodfsurvey/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Mhango, Emmanuel",
+      "orcid": "0000-0003-3197-6244"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["open data", "washdata", "sanitation", "hygiene", "open defecation free", "household survey", "Malawi"],
+  "version": "1.0.1",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/dowaodfsurvey",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/dowaodfsurvey/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
